@@ -1,0 +1,8 @@
+.navbar-breadcrumbs > li:not(:last-child) > a {
+	color: var(--color-neutral-500);
+	font: var(--text-sm-medium);
+}
+.navbar-breadcrumbs > li:last-child > a {
+	color: var(--color-primary-700) !important;
+	font: var(--text-sm-medium);
+}

@@ -1,0 +1,128 @@
+:root {
+	--font-family: "Inter", sans-serif;
+	/* Font sizes */
+	--text-xs: 0.75rem; /* 12px */
+	--text-sm: 0.875rem; /* 14px */
+	--text-md: 1rem; /* 16px */
+	--text-lg: 1.125rem; /* 18px */
+	--text-xl: 1.25rem; /* 20px */
+
+	/* Line heights */
+	--leading-xs: 1.125rem; /* 18px */
+	--leading-sm: 1.25rem; /* 20px */
+	--leading-md: 1.5rem; /* 24px */
+	--leading-lg: 1.75rem; /* 28px */
+	--leading-xl: 1.875rem; /* 30px */
+
+	/* Font weights */
+	--font-regular: 400;
+	--font-medium: 500;
+	--font-semibold: 600;
+	--font-bold: 700;
+
+	/* Combined shorthand tokens (optional but very useful) */
+	--text-xs-regular: var(--font-regular) var(--text-xs) / var(--leading-xs) var(--font-family);
+	--text-xs-medium: var(--font-medium) var(--text-xs) / var(--leading-xs) var(--font-family);
+	--text-xs-semibold: var(--font-semibold) var(--text-xs) / var(--leading-xs) var(--font-family);
+	--text-xs-bold: var(--font-bold) var(--text-xs) / var(--leading-xs) var(--font-family);
+
+	--text-sm-regular: var(--font-regular) var(--text-sm) / var(--leading-sm) var(--font-family);
+	--text-sm-medium: var(--font-medium) var(--text-sm)/var(--leading-sm) var(--font-family);
+	--text-sm-semibold: var(--font-semibold) var(--text-sm) / var(--leading-sm) var(--font-family);
+	--text-sm-bold: var(--font-bold) var(--text-sm) / var(--leading-sm) var(--font-family);
+
+	--text-md-regular: var(--font-regular) var(--text-md) / var(--leading-md) var(--font-family);
+	--text-md-medium: var(--font-medium) var(--text-md) / var(--leading-md) var(--font-family);
+	--text-md-semibold: var(--font-semibold) var(--text-md) / var(--leading-md) var(--font-family);
+	--text-md-bold: var(--font-bold) var(--text-md) / var(--leading-md) var(--font-family);
+
+	--text-lg-regular: var(--font-regular) var(--text-lg) / var(--leading-lg) var(--font-family);
+	--text-lg-medium: var(--font-medium) var(--text-lg) / var(--leading-lg) var(--font-family);
+	--text-lg-semibold: var(--font-semibold) var(--text-lg) / var(--leading-lg) var(--font-family);
+	--text-lg-bold: var(--font-bold) var(--text-lg) / var(--leading-lg) var(--font-family);
+
+	--text-xl-regular: var(--font-regular) var(--text-xl) / var(--leading-xl) var(--font-family);
+	--text-xl-medium: var(--font-medium) var(--text-xl) / var(--leading-xl) var(--font-family);
+	--text-xl-semibold: var(--font-semibold) var(--text-xl) / var(--leading-xl) var(--font-family);
+	--text-xl-bold: var(--font-bold) var(--text-xl) / var(--leading-xl) var(--font-family);
+
+	/* Display sizes */
+	--display-xs: 1.5rem; /* 24px */
+	--display-sm: 1.875rem; /* 30px */
+	--display-md: 2.25rem; /* 36px */
+	--display-lg: 3rem; /* 48px */
+	--display-xl: 3.75rem; /* 60px */
+	--display-2xl: 4.5rem; /* 72px */
+
+	/* Line heights */
+	--display-leading-xs: 2rem; /* 32px */
+	--display-leading-sm: 2.375rem; /* 38px */
+	--display-leading-md: 2.75rem; /* 44px */
+	--display-leading-lg: 3.75rem; /* 60px */
+	--display-leading-xl: 4.5rem; /* 72px */
+	--display-leading-2xl: 5.625rem; /* 90px */
+
+	/* Letter spacing */
+	--display-tracking: -0.02em; /* -2% */
+
+	/* Font weights (reuse if already defined) */
+	--font-regular: 400;
+	--font-medium: 500;
+	--font-semibold: 600;
+	--font-bold: 700;
+
+	/* Combined shorthand tokens */
+	--display-xs-regular: var(--font-regular) var(--display-xs) / var(--display-leading-xs)
+		var(--font-family);
+	--display-xs-medium: var(--font-medium) var(--display-xs) / var(--display-leading-xs)
+		var(--font-family);
+	--display-xs-semibold: var(--font-semibold) var(--display-xs) / var(--display-leading-xs)
+		var(--font-family);
+	--display-xs-bold: var(--font-bold) var(--display-xs) / var(--display-leading-xs)
+		var(--font-family);
+
+	--display-sm-regular: var(--font-regular) var(--display-sm) / var(--display-leading-sm)
+		var(--font-family);
+	--display-sm-medium: var(--font-medium) var(--display-sm) / var(--display-leading-sm)
+		var(--font-family);
+	--display-sm-semibold: var(--font-semibold) var(--display-sm) / var(--display-leading-sm)
+		var(--font-family);
+	--display-sm-bold: var(--font-bold) var(--display-sm) / var(--display-leading-sm)
+		var(--font-family);
+
+	--display-md-regular: var(--font-regular) var(--display-md) / var(--display-leading-md)
+		var(--font-family);
+	--display-md-medium: var(--font-medium) var(--display-md) / var(--display-leading-md)
+		var(--font-family);
+	--display-md-semibold: var(--font-semibold) var(--display-md) / var(--display-leading-md)
+		var(--font-family);
+	--display-md-bold: var(--font-bold) var(--display-md) / var(--display-leading-md)
+		var(--font-family);
+
+	--display-lg-regular: var(--font-regular) var(--display-lg) / var(--display-leading-lg)
+		var(--font-family);
+	--display-lg-medium: var(--font-medium) var(--display-lg) / var(--display-leading-lg)
+		var(--font-family);
+	--display-lg-semibold: var(--font-semibold) var(--display-lg) / var(--display-leading-lg)
+		var(--font-family);
+	--display-lg-bold: var(--font-bold) var(--display-lg) / var(--display-leading-lg)
+		var(--font-family);
+
+	--display-xl-regular: var(--font-regular) var(--display-xl) / var(--display-leading-xl)
+		var(--font-family);
+	--display-xl-medium: var(--font-medium) var(--display-xl) / var(--display-leading-xl)
+		var(--font-family);
+	--display-xl-semibold: var(--font-semibold) var(--display-xl) / var(--display-leading-xl)
+		var(--font-family);
+	--display-xl-bold: var(--font-bold) var(--display-xl) / var(--display-leading-xl)
+		var(--font-family);
+
+	--display-2xl-regular: var(--font-regular) var(--display-2xl) / var(--display-leading-2xl)
+		var(--font-family);
+	--display-2xl-medium: var(--font-medium) var(--display-2xl) / var(--display-leading-2xl)
+		var(--font-family);
+	--display-2xl-semibold: var(--font-semibold) var(--display-2xl) / var(--display-leading-2xl)
+		var(--font-family);
+	--display-2xl-bold: var(--font-bold) var(--display-2xl) / var(--display-leading-2xl)
+		var(--font-family);
+}

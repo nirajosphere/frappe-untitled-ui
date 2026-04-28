@@ -1,0 +1,46 @@
+.body-sidebar-container {
+	--sidebar-width: 250px;
+}
+.body-sidebar {
+	background: var(--color-white);
+}
+.body-sidebar-bottom .avatar-name-email {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	line-height: 1.4;
+}
+.sidebar-header,
+.dropdown-navbar-user {
+	border: 1px solid var(--color-neutral-200);
+	border-radius: var(--radius-xl);
+	padding: var(--spacing-md);
+}
+.sidebar-header .header-title {
+	font: var(--text-sm-semibold);
+}
+.sidebar-header .header-subtitle {
+	font: var(--text-xs-regular);
+	margin-top: 0;
+}
+.body-sidebar .standard-sidebar-item .item-anchor {
+	height: auto;
+}
+.body-sidebar .standard-sidebar-item .item-anchor .sidebar-item-icon {
+	padding: var(--spacing-md);
+}
+.body-sidebar .standard-sidebar-item .item-anchor .sidebar-item-icon .icon-sm {
+	width: var(--spacing-2xl);
+	height: var(--spacing-2xl);
+}
+.body-sidebar .standard-sidebar-item .sidebar-item-label {
+	font: var(--text-sm-medium);
+}
+.body-sidebar .standard-sidebar-item.active-sidebar {
+	background: var(--color-gray-100);
+	border-radius: var(--radius-sm);
+}
+.sidebar-child-item .standard-sidebar-item {
+	padding: var(--spacing-sm);
+	padding-left: 0;
+}

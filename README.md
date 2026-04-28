@@ -1,33 +1,105 @@
-### Untitled UI
+# Untitled UI for Frappe
 
-Untitled UI for Frappe
+<p align="center">
+  <a href="https://aavatto.com" target="_blank">
+    <img src="https://aavatto.com/wp-content/uploads/2021/07/logo-dark.svg" alt="Aavatto Logo" height="40" />
+  </a>
+</p>
 
-### Installation
+<p align="center">
+  Bringing <a href="https://untitledui.com" target="_blank">Untitled UI</a> design concepts to the <a href="https://frappeframework.com" target="_blank">Frappe Framework</a>.<br/>
+  Built with ❤️ by <a href="https://aavatto.com" target="_blank">Aavatto</a>
+</p>
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+<p align="center">
+  <img src="https://img.shields.io/badge/Frappe-version--16-blue?style=flat-square" alt="Frappe v16" />
+  <img src="https://img.shields.io/badge/build-no%20build%20required-brightgreen?style=flat-square" alt="No Build Required" />
+  <img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributions Welcome" />
+</p>
+
+---
+
+## Overview
+
+**Untitled UI for Frappe** is a Frappe app that implements the [Untitled UI](https://untitledui.com) design system into the Frappe Framework — injecting polished, modern UI components that look and feel consistent with the Untitled UI spec.
+
+The app works by **injecting CSS and JS files only**, meaning:
+
+- ✅ No build step required
+- ✅ No Node.js dependency
+- ✅ Truly plug-and-play
+
+---
+
+## Components
+
+### ✅ Currently Implemented
+
+| Component  | Status  |
+| ---------- | ------- |
+| Button     | ✅ Done |
+| Breadcrumb | ✅ Done |
+| Sidebar    | ✅ Done |
+| Input      | ✅ Done |
+| Dropdown   | ✅ Done |
+
+### 🗓️ Roadmap
+
+- Migrate remaining Untitled UI components
+- Revamp core Frappe components (Tables, Forms)
+- Support for complex / composite components
+
+---
+
+## Installation
+
+Make sure you have a working [Frappe bench](https://frappeframework.com/docs/user/en/installation) set up. This app is compatible with **Frappe version-16**.
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch version-16
-bench install-app untitled_ui
+# Step 1: Get the app
+bench get-app <repo_url>
+
+# Step 2: Install on your site
+bench --site <sitename> install-app untitled_ui
 ```
 
-### Contributing
+---
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+## Compatibility
 
-```bash
-cd apps/untitled_ui
-pre-commit install
-```
+| Frappe Version       | Supported     |
+| -------------------- | ------------- |
+| Version 16           | ✅ Yes        |
+| Version 15 and below | ❓ Not tested |
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
+---
 
-- ruff
-- eslint
-- prettier
-- pyupgrade
+## Contributing
 
-### License
+Contributions are welcome and appreciated! Whether it's a bug fix, a new component, or an improvement to an existing one — feel free to open a pull request.
 
-mit
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/my-component`)
+3. Commit your changes (`git commit -m 'Add: MyComponent'`)
+4. Push to your branch (`git push origin feature/my-component`)
+5. Open a Pull Request
+
+Please follow Frappe's [contribution guidelines](https://github.com/frappe/frappe/wiki/Contribution-Guidelines) where applicable.
+
+---
+
+## About Aavatto
+
+[Aavatto Private Limited](https://aavatto.com) is an Ahmedabad-based IT consulting firm specializing in ERPNext and Frappe Framework implementations for domestic and international clients.
+
+---
+
+## License
+
+This project is open source.
+
+---
+
+## ⭐ Support the Project
+
+If this project saves you time or helps improve your Frappe apps, consider giving it a star on GitHub — it helps others discover it and keeps us motivated to build more!

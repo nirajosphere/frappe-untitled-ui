@@ -25,8 +25,20 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/untitled_ui/css/untitled_ui.css"
-# app_include_js = "/assets/untitled_ui/js/untitled_ui.js"
+app_include_css = [
+    "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
+    "/assets/untitled_ui/css/colors.css",
+    "/assets/untitled_ui/css/typography.css",
+    "/assets/untitled_ui/css/shadows.css",
+    "/assets/untitled_ui/css/spacing.css",
+    "/assets/untitled_ui/css/input.css",
+    "/assets/untitled_ui/css/button.css",
+    "/assets/untitled_ui/css/checkbox.css",
+    "/assets/untitled_ui/css/dropdown.css",
+    "/assets/untitled_ui/css/breadcrumbs.css",
+    "/assets/untitled_ui/css/sidebar.css",
+    "/assets/untitled_ui/css/untitled_ui.css"]
+app_include_js = "/assets/untitled_ui/js/untitled_ui.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/untitled_ui/css/untitled_ui.css"

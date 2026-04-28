@@ -1,0 +1,58 @@
+.form .form-control,
+.form-control,
+.desktop-search-wrapper .desktop-navbar-modal-search,
+select.form-control {
+	--input-height: 2.45rem;
+	--color-bg: var(--color-white);
+	--control-bg: var(--color-white);
+	border: 1px solid var(--color-neutral-300);
+	outline: 1px solid transparent;
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-xs);
+	font: var(--text-sm-regular);
+	padding-inline: var(--spacing-lg);
+	padding-block: var(--spacing-md);
+	height: auto;
+}
+.form .form-control:focus,
+.form-control:focus {
+	border-color: var(--color-primary-500);
+	/* border-width: 2px; */
+	padding-inline: calc(var(--spacing-lg) - 1px);
+	box-shadow: none;
+	outline: 1px solid var(--color-primary-500);
+}
+.form .form-control::placeholder,
+.form-control::placeholder {
+	font-weight: normal !important;
+}
+.desktop-search-wrapper .desktop-navbar-modal-search .desktop-search-icon,
+.desktop-search-wrapper .desktop-navbar-modal-search .desktop-search-icon svg,
+.desktop-search-wrapper span.desktop-keyboard-shortcut {
+	color: var(--color-neutral-400);
+	stroke: var(--color-neutral-400);
+}
+.desktop-search-wrapper .desktop-navbar-modal-search .desktop-search-icon svg {
+	margin-right: var(--spacing-xs);
+}
+.desktop-search-wrapper .desktop-navbar-modal-search:hover {
+	outline: none;
+}
+
+.form .control-label {
+	color: var(--color-neutral-700);
+}
+.form .awesomplete .input-with-feedback {
+	--control-bg: var(--color-white);
+}
+.form .frappe-control[data-fieldtype="Select"] .control-input .select-icon,
+.form .frappe-control[data-fieldtype="Select"].form-group .select-icon,
+.form .frappe-control[data-fieldtype="Select"] .control-input .placeholder,
+.form .frappe-control[data-fieldtype="Select"].form-group .placeholder {
+	top: auto;
+	font-weight: normal;
+}
+.input-group .input-group-btn > .btn.match-type-dropdown-btn {
+	height: 100% !important;
+	margin-left: -2px;
+}

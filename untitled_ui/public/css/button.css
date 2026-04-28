@@ -1,0 +1,97 @@
+.btn,
+.page-actions .btn:not(.icon-btn) {
+	transition: 0.3s ease;
+	box-shadow:
+		rgba(0, 0, 0, 0.18) 0px 0px 0px 1px inset,
+		rgba(0, 0, 0, 0.05) 0px -2px 0px 0px inset,
+		rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	padding-block: var(--spacing-md);
+	padding-inline: var(--spacing-lg);
+	height: auto;
+	line-height: 1.25rem;
+}
+.btn.btn-sm,
+.slides-wrapper .slide-footer .btn {
+	border-radius: var(--radius-md);
+}
+.btn.btn-sm {
+	font: var(--text-sm-medium);
+}
+
+.btn:not(.btn-md):not(.btn-lg):not(.btn-xs) {
+	padding-block: var(--spacing-md);
+	padding-inline: var(--spacing-lg);
+	height: auto;
+}
+.btn.btn-primary {
+	background: var(--color-primary-600);
+}
+.btn.btn-primary:hover {
+	background: var(--color-primary-700);
+}
+.btn.btn-primary:focus,
+.btn.btn-primary:active {
+	background: var(--color-primary-600) !important;
+	box-shadow:
+		0px 0px 0px 4px var(--color-primary-500),
+		0px 0px 0px 2px #ffffff,
+		0px 1px 2px 0px rgba(0, 0, 0, 0.05),
+		0px -2px 0px 0px rgba(0, 0, 0, 0.05) inset,
+		0px 0px 0px 1px rgba(0, 0, 0, 0.18) inset !important;
+	outline: 2px solid var(--color-white) !important;
+}
+.btn.btn-light,
+.btn.btn-default {
+	background: var(--color-white);
+	color: var(--color-neutral-700);
+}
+.btn.btn-light:hover,
+.btn.btn-default:hover {
+	background-color: var(--color-mauve-50);
+	color: var(--color-neutral-800);
+}
+.btn-light:not(:disabled):not(.disabled):active,
+.btn-light:not(:disabled):not(.disabled):focus,
+.btn-default:not(:disabled):not(.disabled):active,
+.btn-default:not(:disabled):not(.disabled):focus {
+	background: var(--color-mauve-50) !important;
+	box-shadow:
+		0px 0px 0px 4px var(--color-primary-500),
+		0px 0px 0px 2px #ffffff,
+		0px 1px 2px 0px rgba(0, 0, 0, 0.05),
+		0px -2px 0px 0px rgba(0, 0, 0, 0.05) inset,
+		0px 0px 0px 1px rgba(0, 0, 0, 0.18) inset !important;
+	outline: 2px solid var(--color-white) !important;
+}
+.list-paging-area .btn-group,
+.btn-group {
+	box-shadow:
+		rgba(0, 0, 0, 0.05) 0px -2px 0px 0px inset,
+		rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: var(--radius-md);
+}
+.btn-group .btn {
+	box-shadow: none;
+	background: transparent;
+}
+/* .btn-group .btn:hover {
+	background-color: var(--color-mauve-50);
+} */
+.icon-sm {
+	width: var(--text-sm);
+	height: var(--text-sm);
+}
+.btn .icon,
+.btn .button-icon > svg,
+.icon-btn > svg {
+	color: var(--color-neutral-400);
+	stroke: var(--color-neutral-400);
+	/* fill: var(--color-neutral-400); */
+}
+.btn-primary .icon,
+.btn-primary .button-icon > svg {
+	color: var(--color-white);
+	stroke: var(--color-white);
+	/* fill: var(--color-white); */
+}

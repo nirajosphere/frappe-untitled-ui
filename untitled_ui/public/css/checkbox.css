@@ -1,0 +1,15 @@
+input[type="checkbox"] {
+	--checkbox-size: 1rem;
+	border: 1px solid var(--color-neutral-300);
+	border-radius: var(--radius-xs);
+}
+input[type="checkbox"]:focus {
+	box-shadow:
+		0px 0px 0px 4px var(--color-primary-500),
+		0px 0px 0px 2px var(--color-white);
+	outline: 2px solid var(--color-white);
+}
+input[type="checkbox"]:checked {
+	background-color: var(--color-primary-600);
+	background-image: url("data:image/svg+xml, <svg viewBox='0 0 8 7' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M1 4.00001L2.66667 5.80001L7 1.20001' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
